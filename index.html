@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year Tahira ✨</title>
+<style>
+    .tap-enter{position: absolute;left:50%;top:70%; transform:translateX(-50%) ;z-index: index 10;padding: 14px 34px;border: none ;border-radius: 50px!important;background: linear-gradient(135deg,#ff4d8d,#ff2e63);color: #fff;font-size: 18px;font-weight: 700;box-shadow: 0 0 25px rgba(255,46,99,8);cursor: pointer}
+    
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
+body{background:radial-gradient(circle at top,#4a1166,#12001f 45%,#05000d);color:#fff;min-height:100vh;text-align:center;overflow-x:hidden}
+.page{display:none;min-height:100vh;padding:34px 20px;flex-direction:column;justify-content:center;align-items:center;position:relative;z-index:2}
+.page.active{display:flex}
+h1{font-size:46px;color:#ffd76a;text-shadow:0 0 25px #ff9d00;line-height:1.15;font-style:italic}
+h2{font-size:34px;color:#ffb6d9;text-shadow:0 0 18px #ff4fa3;margin-bottom:16px;font-style:italic}
+p{font-size:17px;line-height:1.8;color:#ffeef7;max-width:470px}
+.btn{background:linear-gradient(45deg,#ff4fa3,#ff8fc7);color:#fff;border:none;padding:15px 34px;border-radius:40px;font-size:18px;margin:22px 6px 0;cursor:pointer;box-shadow:0 0 26px #ff4fa3}
+.card{background:rgba(255,255,255,.09);border:1px solid rgba(255,215,106,.55);border-radius:24px;padding:22px;margin:10px 0;width:100%;max-width:470px}
+.back{position:absolute;top:16px;left:16px;background:rgba(255,255,255,.14);color:#fff;border:1px solid #ffb6d9;padding:8px 16px;border-radius:30px;cursor:pointer}
+.star{position:fixed;top:-40px;z-index:1;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
+@keyframes beat{50%{transform:scale(1.18)}}
+.heart{font-size:44px;animation:beat 1s infinite}
+.boxes{display:flex;gap:10px;margin:24px 0}
+.box{width:58px;height:66px;border:2px solid #ffb6d9;border-radius:16px;font-size:32px;display:flex;align-items:center;justify-content:center;color:#ffd76a;background:rgba(0,0,0,.35)}
+.keys{display:grid;grid-template-columns:repeat(3,82px);gap:12px}
+.key{padding:17px 0;font-size:24px;border:none;border-radius:18px;background:rgba(255,255,255,.92);color:#7a104f;cursor:pointer}
+#timer{font-size:46px;color:#ffd76a;font-weight:bold;text-shadow:0 0 30px gold;margin:22px 0}
+.hero-wrap{position:relative;width:100%;max-width:430px}
+.hero-img{width:100%;display:block;border-radius:22px;box-shadow:0 0 40px #7b1fa2}
+.tap-btn{position:absolute;left:50%;bottom:18.5%;transform:translateX(-50%);background:linear-gradient(45deg,#ff4fa3,#ff8fc7);color:#fff;border:none;padding:16px 40px;border-radius:40px;font-size:19px;cursor:pointer;box-shadow:0 0 30px #ff4fa3;white-space:nowrap;animation:beat 1.5s infinite}
+#noBtn{position:relative;background:rgba(255,255,255,.9);color:#7a104f;box-shadow:none;transition:.18s}
+.bears{font-size:88px;margin:14px 0}
+.comment{text-align:left;background:rgba(0,0,0,.48);border:1px solid rgba(255,182,217,.4);border-radius:18px;padding:14px;margin:9px 0;width:100%;max-width:470px;line-height:1.6}
+.name{color:#ff9ecb;font-weight:bold}
+.hearts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.heart-item{text-align:center}
+.real-heart{width:128px;height:118px;cursor:pointer;animation:heartbeat 1.1s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,79,163,.95))}
+@keyframes heartbeat{0%,100%{transform:scale(1)}25%{transform:scale(1.13)}45%{transform:scale(.97)}}
+.word{font-size:31px;color:#ffd76a;font-style:italic;min-height:40px;text-shadow:0 0 16px gold}
+.cake{font-size:130px;margin:16px 0}
+#flame{font-size:52px;animation:beat .7s infinite}
+.bouquet{font-size:118px;margin:12px 0}
+.tag{display:inline-block;background:rgba(255,255,255,.94);color:#7a104f;border-radius:18px;padding:10px 15px;margin:6px;font-size:15px}
+.slider img{width:282px;height:362px;object-fit:cover;border-radius:26px;border:3px solid #ffb6d9;box-shadow:0 0 32px #ff4fa3;background:#2a053f}
+.collage-box{position:relative;display:flex;gap:8px;justify-content:center}
+.collage-box img{width:158px;height:222px;object-fit:cover;border-radius:20px;border:3px solid #ffd76a}
+.collage-heart{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);font-size:44px}
+.envelope{font-size:150px;cursor:pointer;animation:beat 1.6s infinite}
+.letter{text-align:left;background:#fff8ee;color:#5b2140;border-radius:22px;padding:26px;max-width:470px;width:100%;line-height:1.9;font-style:italic;white-space:pre-line;min-height:330px}
+.gift{font-size:140px;cursor:pointer}
+small{color:#d9c7ff;margin-top:16px}
+/* EK TIME PE SIRF EK PAGE */
+.page{display:none!important}
+.page.active{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-height:100dvh!important;width:100%!important}
+#p0:not(.active),#p0:not(.active) .full-pic,#p0:not(.active) .tap-enter{display:none!important}
+html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
+</style>
+</head>
+<body>
+    <section class="page active" id="p0">
+<img src="logo..jpeg" class="logo-img">
+<h1 style="margin-top:24px">For Tahira ✨</h1>
+
+<button class="tap-enter" onclick="go(1)">💖 Tap to Enter</button>
+</section>
+
+<section class="page" id="p1">
+<div style="font-size:64px">🔐</div>
+<h1>ENTER PASSCODE</h1>
+<p>Something special is waiting for you 💖</p>
+<div class="boxes"><div class="box" id="b0"></div><div class="box" id="b1"></div><div class="box" id="b2"></div><div class="box" id="b3"></div></div>
+<div class="keys" id="keys"></div>
+<p id="wrong" style="margin-top:16px"></p>
+</section>
+
+
+<section class="page" id="p2">
+<div class="heart">💖</div>
+<h2>Bas Thora Sa Intezaar...</h2>
+<p>Surprise theek raat 12 baje khule ga ✨</p>
+<div id="timer">-- : -- : --</div>
+<p>Countdown chal raha hai...</p>
+<button onclick="go(2)" style="position: fixed;bottom: 20px;right: 20px;"
+
+</section>
+
+<section class="page" id="p3">
+<div class="hero-wrap">
+<img src="hero.jpeg" class="hero-img">
+<button class="tap-btn" onclick="go(4)">🎁 Tap to Open ➜</button>
+</div>
+</section>
+
+<section class="page" id="p4">
+<button class="back" onclick="go(3)">← Back</button>
+<h1>Happy New Year,<br>Tahira</h1>
+<div class="bears">🧸💖🐼</div>
+<p>Are you excited for what's next?</p>
+<div>
+<button class="btn" onclick="go(5)">Yes 💖</button>
+<button class="btn" id="noBtn" onmouseover="runNo()" ontouchstart="runNo();return false" onclick="runNo()">No</button>
+</div>
+</section>
+
+<section class="page" id="p5">
+<button class="back" onclick="go(4)">← Back</button>
+<h2>The Best Day Of My Life 🥺</h2>
+<p><b>10 May 2026, din ke 2:27</b><br>Ek TikTok video ke comment me, jahan qismat ne humein milaya...</p>
+<div class="comment"><span class="name">Nimra:</span> muj b teammate chahiaye game mian girl Meri friend list mian koi b nhi h game mian 🥺</div>
+<div class="comment"><span class="name">Anaya:</span> same 😞</div>
+<div class="comment"><span class="name">Nimra:</span> Meri teammate bn jao ❤️</div>
+<div class="comment"><span class="name">Nimra:</span> btao bno gi</div>
+<div class="comment"><span class="name">Anaya:</span> ap free fire kehlti ho... me PUBG kehlti ho agr ap PUBG kehlti ho to why not</div>
+<p>Ruko, kya naam tha creator ka? 🤔🤔🤔<br>Haan, yaad aa gaya! Main kese bhool sakti hun bhala unko 😉<br><b>Mashuuu</b> naam tha, jahan aap mili mujhe 😘😘</p>
+<button class="btn" onclick="go(6)">Continue →</button>
+</section>
+
+<section class="page" id="p6">
+<button class="back" onclick="go(5)">← Back</button>
+<p id="popCount">0/4</p>
+<h2>Tap all 4 hearts 💖</h2>
+<div class="hearts">
+<div class="heart-item"><svg class="real-heart" viewBox="0 0 100 92" onclick="popHeart(this,0)"><defs><radialGradient id="hg1" cx="35%" cy="28%"><stop offset="0%" stop-color="#ffd1e8"/><stop offset="45%" stop-color="#ff5fa8"/><stop offset="100%" stop-color="#c4005f"/></radialGradient></defs><path d="M50 84 C20 62 6 44 6 27 C6 12 17 4 29 4 C39 4 47 10 50 18 C53 10 61 4 71 4 C83 4 94 12 94 27 C94 44 80 62 50 84 Z" fill="url(#hg1)"/><ellipse cx="31" cy="24" rx="11" ry="7" fill="white" opacity=".65" transform="rotate(-24 31 24)"/></svg><div class="word" id="w0"></div></div>
+<div class="heart-item"><svg class="real-heart" viewBox="0 0 100 92" onclick="popHeart(this,1)"><defs><radialGradient id="hg2" cx="35%" cy="28%"><stop offset="0%" stop-color="#ffe9b8"/><stop offset="45%" stop-color="#ffb347"/><stop offset="100%" stop-color="#d97706"/></radialGradient></defs><path d="M50 84 C20 62 6 44 6 27 C6 12 17 4 29 4 C39 4 47 10 50 18 C53 10 61 4 71 4 C83 4 94 12 94 27 C94 44 80 62 50 84 Z" fill="url(#hg2)"/><ellipse cx="31" cy="24" rx="11" ry="7" fill="white" opacity=".65" transform="rotate(-24 31 24)"/></svg><div class="word" id="w1"></div></div>
+<div class="heart-item"><svg class="real-heart" viewBox="0 0 100 92" onclick="popHeart(this,2)"><defs><radialGradient id="hg3" cx="35%" cy="28%"><stop offset="0%" stop-color="#f3d1ff"/><stop offset="45%" stop-color="#c084fc"/><stop offset="100%" stop-color="#7e22ce"/></radialGradient></defs><path d="M50 84 C20 62 6 44 6 27 C6 12 17 4 29 4 C39 4 47 10 50 18 C53 10 61 4 71 4 C83 4 94 12 94 27 C94 44 80 62 50 84 Z" fill="url(#hg3)"/><ellipse cx="31" cy="24" rx="11" ry="7" fill="white" opacity=".65" transform="rotate(-24 31 24)"/></svg><div class="word" id="w2"></div></div>
+<div class="heart-item"><svg class="real-heart" viewBox="0 0 100 92" onclick="popHeart(this,3)"><defs><radialGradient id="hg4" cx="35%" cy="28%"><stop offset="0%" stop-color="#ffc4c4"/><stop offset="45%" stop-color="#ff4d6d"/><stop offset="100%" stop-color="#a4133c"/></radialGradient></defs><path d="M50 84 C20 62 6 44 6 27 C6 12 17 4 29 4 C39 4 47 10 50 18 C53 10 61 4 71 4 C83 4 94 12 94 27 C94 44 80 62 50 84 Z" fill="url(#hg4)"/><ellipse cx="31" cy="24" rx="11" ry="7" fill="white" opacity=".65" transform="rotate(-24 31 24)"/></svg><div class="word" id="w3"></div></div>
+</div>
+<button class="btn" id="heartNext" style="display:none" onclick="go(7)">Continue →</button>
+</section>
+
+<section class="page" id="p7">
+<button class="back" onclick="go(6)">← Back</button>
+<h2>Make a Wish, Tahira ✨</h2>
+<div id="flame">🕯️</div>
+<div class="cake">🎂</div>
+<p id="wishText">Aankhen band karo aur naye saal ke liye ek wish mango...</p>
+<button class="btn" id="wishBtn" onclick="makeWish()">✨ Wish Kar Li</button>
+<button class="btn" id="wishNext" style="display:none" onclick="go(8)">Continue →</button>
+</section>
+
+<section class="page" id="p8">
+<button class="back" onclick="go(7)">← Back</button>
+<h2>Your Rose Bouquet 🌹</h2>
+<div><span class="tag">Forever yours 🤍</span><span class="tag">You make my world beautiful</span></div>
+<div class="bouquet">💐</div>
+<div><span class="tag">You are my sunshine ☀️</span><span class="tag">Happy New Year Tahira ❤️</span><span class="tag">I'm lucky to have you 🥹</span><span class="tag">You are my favorite person 💖</span></div>
+<button class="btn" onclick="go(9)">Continue →</button>
+</section>
+
+<section class="page" id="p9">
+<button class="back" onclick="go(8)">← Back</button>
+<h2>Some Sweet Moments 📸</h2>
+<p>(Swipe all 5 cards)</p>
+<div class="slider" id="sliderBox"><img id="photo" src="tahira1.jpeg"></div>
+<div id="collage" style="display:none">
+<div class="collage-box"><img src="hum1.jpeg"><img src="hum2.jpeg"><div class="collage-heart">❤️</div></div>
+</div>
+<p id="photoCap" style="margin-top:14px;color:#ffb6d9;font-style:italic;font-size:20px">Always your cheerleader</p>
+<p id="photoCount">1 / 5</p>
+<div>
+<button class="btn" onclick="prevPhoto()">⬅ back</button>
+<button class="btn" onclick="nextPhoto()">next ➜</button>
+</div>
+<button class="btn" id="photoNext" style="display:none" onclick="go(10)">Continue →</button>
+</section>
+
+<section class="page" id="p10">
+<button class="back" onclick="go(9)">← Back</button>
+<h2>Tum Meri Bestie Kyun Ho? 💖</h2>
+<div class="card">🌸 Tum meri har baat samajhti ho</div>
+<div class="card">😂 Tumhare saath hasna sab se best lagta hai</div>
+<div class="card">🎮 Pehle teammate bani, phir bestie ban gayi</div>
+<div class="card">💖 Tum hamesha mere saath hoti ho</div>
+<button class="btn" onclick="go(11)">Continue →</button>
+</section>
+
+<section class="page" id="p11">
+<button class="back" onclick="go(10)">← Back</button>
+<h2>A Message From My Heart 💌</h2>
+<div class="envelope" id="envelope" onclick="openLetter()">💌</div>
+<p id="tapLetter">Lifafay pe tap karo</p>
+<div class="letter" id="letter" style="display:none"></div>
+<button class="btn" id="letterNext" style="display:none" onclick="go(12)">Continue →</button>
+</section>
+
+<section class="page" id="p12">
+<button class="back" onclick="go(11)">← Back</button>
+<h2>Meri Dua Tumhare Liye 🤲</h2>
+<div class="card"><p>Allah tumhe hamesha khush rakhe, tumhari har dua qabool ho, tumhe sehat, kamyabi aur bohat saari khushiyan de. Ameen ✨</p></div>
+<button class="btn" onclick="go(13)">Continue →</button>
+</section>
+
+<section class="page" id="p13">
+<button class="back" onclick="go(12)">← Back</button>
+<h2>One Last Thing...</h2>
+<p>Tap the gift <b id="giftCount">3</b> times</p>
+<div class="gift" onclick="tapGift()">🎁</div>
+</section>
+
+<section class="page" id="p14">
+<div class="bears">🧸💖🐼</div>
+<h1>Lots of love for you ❤️</h1>
+<p style="margin-top:16px">Once again, Happy New Year Tahira!<br><b>2026 me mili thi, 2027 me bhi saath rehna hai</b> ♾️</p>
+<button class="btn" onclick="go(3)">↻ Replay</button>
+<small>Made with love by Zaiba 💖</small>
+</section>
+
+<script>
+let current=1;
+function go(n){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById('p'+n).classList.add('active');
+ current=n;window.scrollTo(0,0);
+}
+let entered='';
+const keysBox=document.getElementById('keys');
+[1,2,3,4,5,6,7,8,9,'',0,'⌫'].forEach(k=>{
+ const b=document.createElement('button');b.className='key';b.innerText=k;
+ b.onclick=()=>{
+  if(k==='⌫')entered=entered.slice(0,-1);
+  else if(k!==''&&entered.length<4)entered+=k;
+  for(let i=0;i<4;i++)document.getElementById('b'+i).innerText=entered[i]||'';
+  if(entered.length===4){
+   if(entered==='2027'){startCountdown();go(2);}
+   else{document.getElementById('wrong').innerText='Galat hai, phir socho 🤭';entered='';
+  //setTimeout(()=>go(1),3000)
+   setTimeout(()=>{for(let i=0;i<4;i++)document.getElementById('b'+i).innerText=''},600);}
+  }
+ };
+ keysBox.appendChild(b);
+});
+let serverDiff=0,countdownStarted=false;
+fetch('https://timeapi.io/api/time/current/zone?timeZone=Asia/Karachi')
+.then(r=>r.json()).then(d=>{serverDiff=new Date(d.dateTime)-new Date();}).catch(()=>{});
+function startCountdown(){
+    
+ if(countdownStarted)return;countdownStarted=true;
+ setInterval(()=>{
+  const now=new Date(Date.now()+serverDiff);
+  const target=new Date('2027-01-01T00:00:00');
+  const diff=target-now;
+  if(diff<=0){if(current===2)go(3);return;}
+  const d=Math.floor(diff/86400000);
+  const h=Math.floor(diff%86400000/3600000);
+  const m=Math.floor(diff%3600000/60000);
+  const s=Math.floor(diff%60000/1000);
+  document.getElementById('timer').innerText=(d>0?d+' din : ':'')+String(h).padStart(2,'0')+' : '+String(m).padStart(2,'0')+' : '+String(s).padStart(2,'0');
+ },1000);
+}
+function runNo(){
+ const b=document.getElementById('noBtn');
+ b.style.transform='translate('+(Math.random()*220-110)+'px,'+(Math.random()*260-130)+'px)';
+}
+const words=['You','are','so','special'];let popped=0;
+function popHeart(el,i){
+ if(el.dataset.done)return;el.dataset.done=1;
+ el.style.visibility='hidden';
+ document.getElementById('w'+i).innerText=words[i];
+ popped++;document.getElementById('popCount').innerText=popped+'/4';
+ if(popped===4)document.getElementById('heartNext').style.display='inline-block';
+}
+function makeWish(){
+ document.getElementById('flame').innerText='✨🎆✨';
+ document.getElementById('wishText').innerText='Wish made! Allah tumhari wish poori kare 🤲';
+ document.getElementById('wishBtn').style.display='none';
+ document.getElementById('wishNext').style.display='inline-block';
+}
+const photos=['tahira1.jpeg','tahira2.jpeg','tahira3.jpeg','tahira4.jpeg'];
+const caps=['Always your cheerleader','Late night talks','Favorite detour','Coffee & laughter','Hum dono, besties forever 💖'];
+let pi=0;
+function showPhoto(){
+ const c=pi===4;
+ document.getElementById('sliderBox').style.display=c?'none':'block';
+ document.getElementById('collage').style.display=c?'block':'none';
+ if(!c)document.getElementById('photo').src=photos[pi];
+ document.getElementById('photoCap').innerText=caps[pi];
+ document.getElementById('photoCount').innerText=(pi+1)+' / 5';
+ document.getElementById('photoNext').style.display=c?'inline-block':'none';
+}
+function nextPhoto(){if(pi<4){pi++;showPhoto();}}
+function prevPhoto(){if(pi>0){pi--;showPhoto();}}
+let touchX=null;
+document.addEventListener('touchstart',e=>touchX=e.touches[0].clientX);
+document.addEventListener('touchend',e=>{
+ if(current!==9||touchX===null)return;
+ const dx=e.changedTouches[0].clientX-touchX;
+ if(dx<-40)nextPhoto();if(dx>40)prevPhoto();touchX=null;
+});
+const letterText=`Dearest Tahira,
+
+Happy New Year! 2026 me ek comment se shuru hone wali baat kab itni khaas ban gayi, pata hi nahi chala.
+
+janna ap sirf meri teammate nahi bni meri life ka sb se best part ho, ap meri bestie ho. May this year bring you calm mornings, big wins, aur bohat saari khushiyan.
+
+Keep shining just the way you do.
+
+From Zaiba ❤️`;
+let letterOpened=false;
+function openLetter(){
+ if(letterOpened)return;letterOpened=true;
+ document.getElementById('envelope').style.display='none';
+ document.getElementById('tapLetter').style.display='none';
+ const box=document.getElementById('letter');box.style.display='block';
+ let i=0;
+ const t=setInterval(()=>{
+  box.innerText=letterText.slice(0,++i);
+  if(i>=letterText.length){clearInterval(t);document.getElementById('letterNext').style.display='inline-block';}
+ },35);
+}
+let giftTaps=3;
+function tapGift(){
+ giftTaps--;document.getElementById('giftCount').innerText=Math.max(giftTaps,0);
+ if(giftTaps<=0)go(14);
+}
+for(let i=0;i<70;i++){
+ const s=document.createElement('div');s.className='star';
+
+ s.style.left=Math.random()*100+'vw';
+ s.style.fontSize=(11+Math.random()*17)+'px';
+ s.style.animationDuration=(4+Math.random()*6)+'s';
+ s.style.animationDelay=(-Math.random()*6)+'s';
+ document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
