@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy New Year Tahira ✨</title>
 <style>
-    .tap-enter{position: absolute;left:50%;top:70%; transform:translateX(-50%) ;z-index: index 10;padding: 14px 34px;border: none ;border-radius: 50px!important;background: linear-gradient(135deg,#ff4d8d,#ff2e63);color: #fff;font-size: 18px;font-weight: 700;box-shadow: 0 0 25px rgba(255,46,99,8);cursor: pointer}
+    .tap-enter{position: absolute;left:50%;top:70%; transform:translateX(-50%) ;z-index:10;padding: 14px 34px;border: none ;border-radius: 50px!important;background: linear-gradient(135deg,#ff4d8d,#ff2e63);color: #fff;font-size: 18px;font-weight: 700;box-shadow: 0 0 25px rgba(255,46,99,8);cursor: pointer}
     
     *{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
 body{background:radial-gradient(circle at top,#4a1166,#12001f 45%,#05000d);color:#fff;min-height:100vh;text-align:center;overflow-x:hidden}
@@ -79,15 +79,24 @@ p{font-size:16px;width:100%}
 .btn{padding:14px 28px;font-size:17px}
 .tap-btn{bottom:16%;padding:14px 30px;font-size:17px}
 
+    /* BUTTON PIC KE UPAR */
+.hero-wrap{position:relative;width:82vw;max-width:340px;margin:0 auto}
+.hero-wrap .logo-img{width:100%}
+.tap-enter{position:absolute;left:50%;bottom:22px;top:auto;transform:translateX(-50%);margin:0;white-space:nowrap;z-index:10;animation:beat 1.5s infinite}
+
 </style>
 </head>
 <body>
-    <section class="page active" id="p0">
-<img src="logo..jpeg" class="logo-img">
-<h1 style="margin-top:24px">For Tahira ✨</h1>
 
+    <section class="page active" id="p0">
+<div class="hero-wrap">
+<img src="logo..jpeg" class="logo-img">
 <button class="tap-enter" onclick="go(1)">💖 Tap to Enter</button>
+</div>
+<h1 style="margin-top:24px">For Tahira ✨</h1>
 </section>
+    
+   
 
 <section class="page" id="p1">
 <div style="font-size:64px">🔐</div>
@@ -106,10 +115,15 @@ p{font-size:16px;width:100%}
 <p>Surprise theek raat 12 baje khule ga ✨</p>
 <div id="timer">-- : -- : --</div>
 <p>Countdown chal raha hai...</p>
-<button onclick="go(2)" style="position: fixed;bottom: 20px;right: 20px;">
+    <button onclick="go(2)" style="position: fixed;bottom: 20px;right: 20px;"></button>
 </section>
 
-
+<section class="page" id="p3">
+<div class="hero-wrap">
+<img src="hero.jpeg" class="hero-img">
+<button class="tap-btn" onclick="go(4)">🎁 Tap to Open ➜</button>
+</div>
+</section>
 
 <section class="page" id="p4">
 <button class="back" onclick="go(3)">← Back</button>
