@@ -55,6 +55,30 @@ small{color:#d9c7ff;margin-top:16px}
 .page.active{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-height:100dvh!important;width:100%!important}
 #p0:not(.active),#p0:not(.active) .full-pic,#p0:not(.active) .tap-enter{display:none!important}
 html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
+
+/* MOBILE FIX */
+.logo-img{width:82vw;max-width:340px;height:auto;border-radius:22px;display:block;margin:0 auto;box-shadow:0 0 35px #7b1fa2}
+#p0{justify-content:flex-start;padding-top:28px}
+.tap-enter{position:static;transform:none;margin-top:26px;z-index:10}
+h1{font-size:clamp(32px,9vw,46px)}
+h2{font-size:clamp(26px,7.5vw,34px)}
+p{font-size:16px;width:100%}
+.page{padding:28px 16px}
+.keys{grid-template-columns:repeat(3,76px)}
+.key{padding:15px 0}
+.box{width:52px;height:60px}
+.hearts{gap:12px}
+.real-heart{width:38vw;max-width:128px;height:auto}
+.slider img{width:82vw;max-width:282px;height:auto;aspect-ratio:282/362}
+.collage-box img{width:42vw;max-width:158px;height:auto;aspect-ratio:158/222}
+.bears{font-size:64px}
+.cake{font-size:96px}
+.bouquet{font-size:88px}
+.envelope,.gift{font-size:104px}
+#timer{font-size:clamp(30px,9vw,46px)}
+.btn{padding:14px 28px;font-size:17px}
+.tap-btn{bottom:16%;padding:14px 30px;font-size:17px}
+
 </style>
 </head>
 <body>
@@ -74,6 +98,7 @@ html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
 <p id="wrong" style="margin-top:16px"></p>
 </section>
 
+    
 
 <section class="page" id="p2">
 <div class="heart">💖</div>
@@ -81,16 +106,10 @@ html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
 <p>Surprise theek raat 12 baje khule ga ✨</p>
 <div id="timer">-- : -- : --</div>
 <p>Countdown chal raha hai...</p>
-<button onclick="go(2)" style="position: fixed;bottom: 20px;right: 20px;"
-
+<button onclick="go(2)" style="position: fixed;bottom: 20px;right: 20px;">
 </section>
 
-<section class="page" id="p3">
-<div class="hero-wrap">
-<img src="hero.jpeg" class="hero-img">
-<button class="tap-btn" onclick="go(4)">🎁 Tap to Open ➜</button>
-</div>
-</section>
+
 
 <section class="page" id="p4">
 <button class="back" onclick="go(3)">← Back</button>
@@ -107,11 +126,13 @@ html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
 <button class="back" onclick="go(4)">← Back</button>
 <h2>The Best Day Of My Life 🥺</h2>
 <p><b>10 May 2026, din ke 2:27</b><br>Ek TikTok video ke comment me, jahan qismat ne humein milaya...</p>
+    <p><br> Hmri first time Kiya or kesy baat hoi 🤭🤭😉</p>
 <div class="comment"><span class="name">Nimra:</span> muj b teammate chahiaye game mian girl Meri friend list mian koi b nhi h game mian 🥺</div>
 <div class="comment"><span class="name">Anaya:</span> same 😞</div>
 <div class="comment"><span class="name">Nimra:</span> Meri teammate bn jao ❤️</div>
 <div class="comment"><span class="name">Nimra:</span> btao bno gi</div>
 <div class="comment"><span class="name">Anaya:</span> ap free fire kehlti ho... me PUBG kehlti ho agr ap PUBG kehlti ho to why not</div>
+    <p><b> Soucha nhi tha ik comment section me baat krny ke Baad hmri itni achi dosti ho gi or ap Meri bestie bn Jao gi 😍thank you hr cheese ke liayy😘🥰</b>
 <p>Ruko, kya naam tha creator ka? 🤔🤔🤔<br>Haan, yaad aa gaya! Main kese bhool sakti hun bhala unko 😉<br><b>Mashuuu</b> naam tha, jahan aap mili mujhe 😘😘</p>
 <button class="btn" onclick="go(6)">Continue →</button>
 </section>
@@ -168,10 +189,10 @@ html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
 <section class="page" id="p10">
 <button class="back" onclick="go(9)">← Back</button>
 <h2>Tum Meri Bestie Kyun Ho? 💖</h2>
-<div class="card">🌸 Tum meri har baat samajhti ho</div>
-<div class="card">😂 Tumhare saath hasna sab se best lagta hai</div>
-<div class="card">🎮 Pehle teammate bani, phir bestie ban gayi</div>
-<div class="card">💖 Tum hamesha mere saath hoti ho</div>
+<div class="card">🌸 ap meri hr baat samjhti ho kehny ki zarorat hi nhi pri kabhi <br>you are the best frined and forever friend🥰💕💖</div>
+<div class="card">😂 apky saath hasna or baaty krna sab se best lagta hai.Hyyy me Kahi melt na ho jay 🤭🤭😚😘 </div>
+<div class="card">🎮 Pehle  hm teammate bany, phir bestie ban gayi</div>
+<div class="card">💖 ap hamesha mere saath hoti ho</div>
 <button class="btn" onclick="go(11)">Continue →</button>
 </section>
 
@@ -187,7 +208,7 @@ html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
 <section class="page" id="p12">
 <button class="back" onclick="go(11)">← Back</button>
 <h2>Meri Dua Tumhare Liye 🤲</h2>
-<div class="card"><p>Allah tumhe hamesha khush rakhe, tumhari har dua qabool ho, tumhe sehat, kamyabi aur bohat saari khushiyan de. Ameen ✨</p></div>
+<div class="card"><p>Allah apko hamesha khush rakhe, apki har dua qabool ho, apko sehat, kamyabi aur bohat saari khushiyan de.Or hmri hr dsoti ko hamesha qaim rkhy or logo ki nzroo se bacha kr rkhy. Ameen ✨</p></div>
 <button class="btn" onclick="go(13)">Continue →</button>
 </section>
 
@@ -201,9 +222,9 @@ html,body{margin:0!important;padding:0!important;overflow-x:hidden!important}
 <section class="page" id="p14">
 <div class="bears">🧸💖🐼</div>
 <h1>Lots of love for you ❤️</h1>
-<p style="margin-top:16px">Once again, Happy New Year Tahira!<br><b>2026 me mili thi, 2027 me bhi saath rehna hai</b> ♾️</p>
+<p style="margin-top:16px">Once again, Happy New Year bestie or 🥰💕💖!<br><b>2026 me mili thi, 2027 me bhi saath rehna hai or inshallah agy bhi sath rhy rhy gy</b> ♾️</p>
 <button class="btn" onclick="go(3)">↻ Replay</button>
-<small>Made with love by Zaiba 💖</small>
+<small>Made with love by Zaiba Your bestie 💖</small>
 </section>
 
 <script>
@@ -291,7 +312,7 @@ const letterText=`Dearest Tahira,
 
 Happy New Year! 2026 me ek comment se shuru hone wali baat kab itni khaas ban gayi, pata hi nahi chala.
 
-janna ap sirf meri teammate nahi bni meri life ka sb se best part ho, ap meri bestie ho. May this year bring you calm mornings, big wins, aur bohat saari khushiyan.
+janna ap sirf meri teammate nahi bni meri life ka sb se best part ho, ap meri bestie ho.ik sath bht maza ata hai ohh yaar jb ap care krti ho bht acha lgta me to melt hoty hoty bachti ho 🤭🤭😉😉 kahi or na bn jay na 🤭🤭.Mazak kr rhi ho mujh ap pr yaqeen hai . Yor are the best friend in me life 🥰💕💖 May this year bring you calm mornings, big wins, aur bohat saari khushiyan.
 
 Keep shining just the way you do.
 
@@ -315,7 +336,7 @@ function tapGift(){
 }
 for(let i=0;i<70;i++){
  const s=document.createElement('div');s.className='star';
-
+s.innerText='✨';
  s.style.left=Math.random()*100+'vw';
  s.style.fontSize=(11+Math.random()*17)+'px';
  s.style.animationDuration=(4+Math.random()*6)+'s';
