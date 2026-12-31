@@ -90,8 +90,24 @@ p{font-size:16px;width:100%}
   animation:none!important;
   padding:10px 22px!important;
   font-size:15px!important;
-  bottom:18px!important;
   transform:translateX(-50%)!important;
+}
+ /* HERO BUTTON CHOTA AUR UPAR */
+.tap-btn{
+  animation:none!important;
+  padding:10px 24px!important;
+  font-size:15px!important;
+  bottom:26%!important;
+  transform:translateX(-50%)!important;
+  max-width:70%!important;
+}
+ /* NO BUTTON ANIMATION */
+@keyframes noWiggle{
+  0%,100%{rotate:-3deg}
+  50%{rotate:3deg}
+}
+#noBtn{
+  animation:noWiggle .5s ease-in-out infinite;
 }
  
 </style>
